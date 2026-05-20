@@ -1,0 +1,6 @@
+{
+  "name": "Ahmad Dairy Farm Management System",
+  "description": "Offline Localhost Web Application for Dairy Farm Management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
